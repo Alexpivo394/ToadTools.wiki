@@ -1,5 +1,9 @@
 ### [🏠 Главная](Home)
 
+**Вход**
+
+*   [Подключение к ToadFlow](ToadFlow)
+
 **BIM**
 
 *   [ParamChecker](ParamChecker)
@@ -11,6 +15,7 @@
 
 **Общие**
 
+*   [Коллизии](Collisions)
 *   [Умные выноски](SmartTags)
 *   [Запись количества](QuantityCheck)
 *   [Запись прочерков](WriteDash)
