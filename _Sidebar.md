@@ -2,9 +2,10 @@
 
 *   [Установка и обновление](Install)
 
-**Вход**
+**ToadTools**
 
-*   [Подключение к ToadFlow](ToadFlow)
+*   [Настройки](Settings)
+*   [ToadFlow в ToadTools](ToadFlow)
 
 **BIM**
 
